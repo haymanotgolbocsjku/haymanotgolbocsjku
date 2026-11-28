@@ -1,4 +1,4 @@
-👋 Hi, I'm Haymanot Golbo!
+👋 Hi, I'm Haymanot Golbo
 
  💻 Computer Science Graduate | Web Developer | Creative Tech Enthusiast
 
